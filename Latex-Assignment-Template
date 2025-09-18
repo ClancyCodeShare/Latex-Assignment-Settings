@@ -1,0 +1,49 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage[a4paper, total={6in, 8in},
+  top = 0.75in, bottom = 0.75in, left = 0.75in, right = 0.75in]{geometry}
+\frenchspacing
+\usepackage{enumitem}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\usepackage{todonotes}
+\usepackage{booktabs}
+\numberwithin{equation}{section} %equation numbering within sections
+
+%maths typsetting
+\usepackage{bm}
+\usepackage{bbm}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{physics} %derivative shorthands
+\usepackage{siunitx} %consistent SI unit formatting
+\usepackage{cancel} %strike-out terms in expressions
+\usepackage{xfrac} %nice side-ways fractions
+\usepackage{hyperref}
+\usepackage[capitalize]{cleveref}
+
+% New section settings:
+% \numberwithin{equation}{section}
+
+
+\title{}
+\author{}
+\date{}
+
+\begin{document}
+%my timesaving functions
+\newcommand{\iter}[3][i]{_{#1=#2}^{#3}}
+\newcommand{\vars}[1][x]{#1_1,...,#1_n}
+\newcommand{\R}{\mathbb{R}}   % real numbers
+\newcommand{\N}{\mathbb{N}}   % naturals
+\newcommand{\E}{\mathbb{E}}   % expectation
+\newcommand{\P}{\mathbb{P}}   % probability
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+
+\maketitle
+
+
+\end{document}

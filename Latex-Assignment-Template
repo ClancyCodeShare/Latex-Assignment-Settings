@@ -8,7 +8,6 @@
 \setlength{\parskip}{6pt}
 \usepackage{todonotes}
 \usepackage{booktabs}
-\numberwithin{equation}{section} %equation numbering within sections
 
 %maths typsetting
 \usepackage{bm}

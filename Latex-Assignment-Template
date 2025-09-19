@@ -22,7 +22,7 @@
 \usepackage{cancel} %strike-out terms in expressions
 \usepackage{xfrac} %nice side-ways fractions
 \usepackage{hyperref}
-\usepackage[capitalize]{cleveref}
+\usepackage[capitalize, nameinlink]{cleveref}
 
 % New section settings:
 % \numberwithin{equation}{section}

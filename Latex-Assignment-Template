@@ -36,13 +36,17 @@
 \newcommand{\iter}[3][i]{_{#1=#2}^{#3}}
 \newcommand{\vars}[1][x]{#1_1,...,#1_n}
 \newcommand{\R}{\mathbb{R}}   % real numbers
-\newcommand{\N}{\mathbb{N}}   % naturals
 \newcommand{\E}{\mathbb{E}}   % expectation
-\newcommand{\P}{\mathbb{P}}   % probability
+\newcommand{\Prob}{\mathbb{P}}   % probability
 \newcommand{\Var}{\operatorname{Var}}
 \newcommand{\Cov}{\operatorname{Cov}}
 
 \maketitle
+
+\numberwithin{equation}{section} %Counts for equations, figures and counters are indexed by the section.
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+
 
 
 \end{document}
